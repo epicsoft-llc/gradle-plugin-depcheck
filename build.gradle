@@ -1,10 +1,10 @@
 plugins {
   id "java-gradle-plugin"
-  // Plain Kotlin sources, not kotlin-dsl: need not equal the Kotlin embedded in the wrapper (Gradle 9.9.3: 2.4.21)
-  id "org.jetbrains.kotlin.jvm" version "2.4.21"
+  // Plain Kotlin sources, not kotlin-dsl: need not equal the Kotlin embedded in the wrapper (Gradle 9.9.4: 2.4.21)
+  id "org.jetbrains.kotlin.jvm" version "2.5.0"
   id "maven-publish"
   id "com.gradle.plugin-publish" version "2.2.1"
-  id "com.github.jk1.dependency-license-report" version "3.1.5"
+  id "com.github.jk1.dependency-license-report" version "3.1.6"
 }
 
 group = "one.epicsoft"
